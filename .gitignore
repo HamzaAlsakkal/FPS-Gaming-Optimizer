@@ -1,0 +1,49 @@
+# FPS Gaming Optimizer - Git Ignore File
+
+# Windows specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs directory (but keep the folder structure)
+logs/*.log
+logs/*.csv
+logs/monitor.running
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# System files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PowerShell specific
+*.ps1xml
+
+# User specific settings (keep template configs)
+configs/user-*.json
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.directory
+.fuse_hidden*
+
+# Keep important empty directories
+!logs/.gitkeep
+!.github/

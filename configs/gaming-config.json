@@ -1,0 +1,189 @@
+{
+  "gamingProfiles": {
+    "competitive": {
+      "name": "Competitive Gaming",
+      "description": "Maximum performance for competitive FPS games",
+      "settings": {
+        "cpuPriority": "High",
+        "gpuPowerMode": "Maximum Performance",
+        "ramOptimization": true,
+        "disableWindowsGameMode": true,
+        "disableFullscreenOptimizations": true,
+        "networkOptimization": true,
+        "backgroundServicesReduction": "Aggressive"
+      },
+      "processes": {
+        "gamingProcesses": ["steam", "epicgameslauncher", "origin", "uplay", "battlenet", "gog"],
+        "priorityLevel": "High",
+        "affinityMask": "0xFF"
+      }
+    },
+    "casual": {
+      "name": "Casual Gaming",
+      "description": "Balanced performance for casual gaming",
+      "settings": {
+        "cpuPriority": "Above Normal",
+        "gpuPowerMode": "Optimal Power",
+        "ramOptimization": true,
+        "disableWindowsGameMode": false,
+        "disableFullscreenOptimizations": false,
+        "networkOptimization": false,
+        "backgroundServicesReduction": "Moderate"
+      },
+      "processes": {
+        "gamingProcesses": ["steam", "epicgameslauncher", "origin", "uplay", "battlenet", "gog"],
+        "priorityLevel": "Above Normal",
+        "affinityMask": "0x0F"
+      }
+    },
+    "streaming": {
+      "name": "Gaming + Streaming",
+      "description": "Optimized for gaming while streaming",
+      "settings": {
+        "cpuPriority": "High",
+        "gpuPowerMode": "Maximum Performance",
+        "ramOptimization": true,
+        "disableWindowsGameMode": false,
+        "disableFullscreenOptimizations": true,
+        "networkOptimization": true,
+        "backgroundServicesReduction": "Minimal"
+      },
+      "processes": {
+        "gamingProcesses": ["steam", "epicgameslauncher", "obs64", "streamlabs", "xsplit"],
+        "priorityLevel": "High",
+        "affinityMask": "0xFF"
+      }
+    }
+  },
+  "systemSettings": {
+    "powerPlan": {
+      "gaming": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+      "balanced": "381b4222-f694-41f0-9685-ff5bb260df2e",
+      "powersaver": "a1841308-3541-4fab-bc81-f71556f20b4a"
+    },
+    "nvidiaSettings": {
+      "maxPerformanceClocks": {
+        "rtx4060": {
+          "memoryClock": 5001,
+          "graphicsClock": 1590
+        }
+      },
+      "powerModes": {
+        "maxPerformance": 1,
+        "auto": 0
+      }
+    },
+    "servicesManagement": {
+      "stopForGaming": [
+        "Spooler",
+        "Fax", 
+        "MapsBroker",
+        "lfsvc",
+        "WSearch",
+        "SysMain",
+        "TabletInputService"
+      ],
+      "criticalServices": [
+        "AudioEndpointBuilder",
+        "Audiosrv",
+        "EventLog",
+        "PlugPlay",
+        "Power",
+        "RpcSs",
+        "Schedule",
+        "Winmgmt"
+      ]
+    }
+  },
+  "monitoringSettings": {
+    "performance": {
+      "defaultInterval": 2,
+      "alertThresholds": {
+        "cpuUsage": 85,
+        "memoryUsage": 85,
+        "gpuUsage": 95,
+        "gpuTemperature": 80
+      },
+      "counters": {
+        "cpu": "\\Processor(_Total)\\% Processor Time",
+        "memory": "\\Memory\\Available MBytes",
+        "diskRead": "\\PhysicalDisk(_Total)\\Disk Read Bytes/sec",
+        "diskWrite": "\\PhysicalDisk(_Total)\\Disk Write Bytes/sec",
+        "networkIn": "\\Network Interface(*)\\Bytes Received/sec",
+        "networkOut": "\\Network Interface(*)\\Bytes Sent/sec"
+      }
+    }
+  },
+  "cleanupSettings": {
+    "tempDirectories": [
+      "%TEMP%",
+      "%LOCALAPPDATA%\\Temp",
+      "%SYSTEMROOT%\\Temp",
+      "%SYSTEMROOT%\\Prefetch",
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\Temporary Internet Files",
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\INetCache",
+      "%SYSTEMROOT%\\SoftwareDistribution\\Download",
+      "%PROGRAMDATA%\\Microsoft\\Windows\\WER\\ReportQueue",
+      "%LOCALAPPDATA%\\CrashDumps"
+    ],
+    "browserPaths": {
+      "chrome": [
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\Cache",
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\Code Cache",
+        "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\GPUCache"
+      ],
+      "edge": [
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\Cache",
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\Code Cache",
+        "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\GPUCache"
+      ],
+      "firefox": [
+        "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*\\cache2",
+        "%LOCALAPPDATA%\\Mozilla\\Firefox\\Profiles\\*\\startupCache"
+      ]
+    },
+    "safetyChecks": {
+      "createRestorePoint": true,
+      "confirmBeforeDelete": false,
+      "excludeActiveFiles": true,
+      "logAllOperations": true
+    }
+  },
+  "userPreferences": {
+    "defaultProfile": "competitive",
+    "autoOptimization": {
+      "enabled": false,
+      "gameDetection": true,
+      "revertOnExit": true
+    },
+    "notifications": {
+      "showOptimizationStatus": true,
+      "showPerformanceAlerts": true,
+      "showCleanupResults": true
+    },
+    "logging": {
+      "enabled": true,
+      "level": "Info",
+      "maxLogSize": "10MB",
+      "keepLogs": 30
+    }
+  },
+  "hardwareProfiles": {
+    "acerPredator": {
+      "name": "Acer Predator PHN16-71",
+      "cpu": "Intel Core i7-13700HX",
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "ram": "16GB",
+      "storage": "NVMe SSD",
+      "optimizations": {
+        "cpuCores": 16,
+        "cpuThreads": 24,
+        "gpuVRAM": 8192,
+        "maxTDP": 119,
+        "coolingProfile": "Gaming"
+      }
+    }
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2025-09-18"
+}

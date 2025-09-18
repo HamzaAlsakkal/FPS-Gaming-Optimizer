@@ -1,0 +1,2 @@
+# Keep this directory in Git
+# This file ensures the logs directory is tracked but log files are ignored
